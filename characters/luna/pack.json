@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "luna",
+  "creator": {
+    "name": "tugutam55-hue",
+    "url": "https://github.com/tugutam55-hue"
+  },
+  "order": 14,
+  "accent": "#B7A6E8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 6
+    },
+    "eyeGaze": {
+      "irisX": 8,
+      "irisUpY": 5,
+      "irisDownY": 6,
+      "pupilX": 9,
+      "pupilUpY": 6,
+      "pupilDownY": 7,
+      "highlightMainX": 5,
+      "highlightMainY": 3,
+      "highlightSubX": 3,
+      "highlightSubY": 2
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "Luna",
+      "studioTitle": "Luna Studio",
+      "tagline": "薰衣草双马尾 · 猫耳耳机",
+      "featureHint": "星星发夹、格纹裙与不对称长袜",
+      "keywords": "Luna 双马尾 猫耳耳机 薰衣草 luna"
+    },
+    "zh-TW": {
+      "name": "Luna",
+      "studioTitle": "Luna Studio",
+      "tagline": "薰衣草雙馬尾 · 貓耳耳機",
+      "featureHint": "星星髮夾、格紋裙與不對稱長襪",
+      "keywords": "Luna 雙馬尾 貓耳耳機 薰衣草 luna"
+    },
+    "en": {
+      "name": "Luna",
+      "studioTitle": "Luna Studio",
+      "tagline": "Lavender twin-tails and cat-ear headphones",
+      "featureHint": "Star hairpins, plaid skirt, asymmetric stockings",
+      "keywords": "luna twin tails cat ear headphones lavender plaid skirt"
+    },
+    "ja": {
+      "name": "Luna",
+      "studioTitle": "Luna Studio",
+      "tagline": "ラベンダーのツインテールと猫耳ヘッドホン",
+      "featureHint": "星のヘアピン、チェックのスカート、左右非対称のストッキング",
+      "keywords": "Luna ツインテール 猫耳 ヘッドホン ラベンダー"
+    },
+    "ko": {
+      "name": "Luna",
+      "studioTitle": "Luna Studio",
+      "tagline": "라벤더 트윈테일과 고양이 귀 헤드폰",
+      "featureHint": "별 머리핀, 체크 스커트, 비대칭 스타킹",
+      "keywords": "Luna 트윈테일 고양이 귀 헤드폰 라벤더"
+    }
+  }
+}
